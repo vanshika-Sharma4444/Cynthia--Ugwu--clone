@@ -1,0 +1,258 @@
+@import url('https://api.fontshare.com/css?f[]=general-sans@200,300,400,500,600,700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    font-family: "General Sans", sans-serif;
+    box-sizing:border-box;
+
+}
+html,body{
+  
+    width:100%;
+   }
+   #minicircle{
+    width: 10px;
+    transition: cubic-bezier(0.19, 1, 0.22, 1) 1s;
+    height: 10px;
+    position: absolute;
+    z-index: 99999;
+    border-radius: 50%;
+    background-color: #fff;
+   }
+   .bounding{
+    width: fit-content;
+    
+    overflow: hidden;
+   }
+   .bounding .boundingelem{
+    transform: translateY(100%);
+   }
+.main{
+    width: 100%;
+    background-color: black;
+}
+#hero{
+    color: #fff;
+    width:100%;
+    height:100vh;
+    background-color: black;
+    position: relative;
+    overflow: visible;
+}
+#nav{
+    width: 100%;
+    padding:20px 40px;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 10;
+    background-color: black;
+}
+#nav a {
+    color:#fff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+}
+#nav h4 {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 500;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+#heading{
+    margin-top: 90px;
+}
+#heading h1{
+    font-size:10vw;
+    font-family: "General Sans Medium";
+    line-height: 1;
+    text-transform: uppercase;
+    font-weight: 900;
+     opacity: .6;/* to make dull the text */
+     margin-left: 30px;
+
+}
+#heading #secondh1{
+    margin-left: 130px;
+}
+.blocktext {
+    width:fit-content;
+   
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+   
+}
+.blocktext h5{
+    text-align: right;
+    text-transform: uppercase;
+    font-size: 15px;
+}
+#chotiheadings{
+    margin-top: 100px;
+    padding-right: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+align-items: end;
+
+}
+#chotiheadings h5{
+ text-align: right;
+ text-transform: uppercase;
+ font-size: 1vw;
+ margin-top: .5vw;
+ opacity:0;
+}
+#herofooter{
+    width: 100%;
+    position: absolute;
+    bottom: 3%;
+    padding: 0 2vw;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#herofooter a{
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+#herofooter .circle{
+    width:25px;
+    height:25px;
+    background-color: #888;
+    border-radius: 50%;
+display: flex;
+align-items: center;
+}
+#herofooter #iconset{
+    display: flex;
+    gap: 5px;
+    
+}
+#second{
+    color: #fff;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    padding-top: 200px;
+    padding-right: 10vw;
+}
+.elem{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width:100%;
+    border-top:1px solid #888;
+    padding-right: 0;
+    padding: 3.5vw 3vw;
+    
+}
+.elem h1{
+    text-transform: uppercase;
+    font-size: 7.6vw;
+  opacity: .7;
+}
+.elem .elemlast{
+    border-bottom: 1px solid #888;
+}
+.elem img{
+    height: 140%;
+    opacity: 0;
+    position: absolute;
+    z-index: 999;
+    border-radius: 10px;
+}
+#about{
+    display: flex;
+    color: #fff;
+    width: 100%;
+    background-color: black;
+    padding: 10vw 10vw;
+    align-items: center;
+    /* justify-content: space-between; */
+    gap: 50px;
+    padding-left: 40vw;
+}
+#about img{
+    width:200px
+}
+#textabout{
+    width: 25rem;
+    
+}
+#textabout h5{
+    text-transform: uppercase;
+    opacity: .6;
+    margin-bottom: 10px;
+}
+#textabout p{
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+#textabout a{
+    padding: 12px 22px;
+    border: 1px solid #fff;
+    border-radius: 100px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 12px;
+    display: inline-block;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#textabout a:hover {
+    background-color: #fff;
+    color: #000;
+}
+#subscribe{
+    background-color: black;
+    color: #fff;
+    padding: 20px 30px;
+    padding: 7vw;
+}
+#subscribe h5{
+    text-transform: uppercase;
+    opacity: .6;
+   
+
+}
+#subscribe h3{
+    font-size: 14px;
+    margin-top: 10px;
+    text-transform: uppercase;
+}
+#footer{
+    background-color: black;
+    color: #fff;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 30px;
+}
+#footer #footerleft{
+    display: flex;
+    gap: 20px;
+
+}
+#footerright{
+    display: flex;
+    gap: 30px;
+}
+#footer a{
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 500;
+}
